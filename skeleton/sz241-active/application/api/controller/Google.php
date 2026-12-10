@@ -10,17 +10,9 @@ namespace app\api\controller;
 
 use app\common\controller\Api;
 use think\Db;
-use think\Config;
-use think\Loader;
 
 class Google extends Api
 {
-    public function index()
-    {
-        // 内部业务实现略
-        throw new \RuntimeException('not implemented');
-    }
-
     public function get_keys()
     {
         // 内部业务实现略
@@ -33,13 +25,7 @@ class Google extends Api
         throw new \RuntimeException('not implemented');
     }
 
-    public function check_code($code)
-    {
-        // 内部业务实现略
-        throw new \RuntimeException('not implemented');
-    }
-
-    public function check_test()
+    public function check_code($code = '')
     {
         // 内部业务实现略
         throw new \RuntimeException('not implemented');
