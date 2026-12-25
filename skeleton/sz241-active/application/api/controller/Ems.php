@@ -10,9 +10,11 @@ namespace app\api\controller;
 
 use app\common\controller\Api;
 use app\common\library\Ems as Emslib;
+use app\common\library\RegistrationEmail as RegistrationEmailLib;
 use app\common\model\User;
-use think\Db;
 use think\Config;
+use think\Db;
+use think\Log;
 
 class Ems extends Api
 {
@@ -22,7 +24,31 @@ class Ems extends Api
         throw new \RuntimeException('not implemented');
     }
 
-    public function api_send($email,$event,$data=[])
+    private function getParam($key, $default = '')
+    {
+        // 内部业务实现略
+        throw new \RuntimeException('not implemented');
+    }
+
+    public static function loadMailSettings()
+    {
+        // 内部业务实现略
+        throw new \RuntimeException('not implemented');
+    }
+
+    public static function renderDefaultMessage(array $params, $senderName)
+    {
+        // 内部业务实现略
+        throw new \RuntimeException('not implemented');
+    }
+
+    public static function deliverEmsEmail(array $params)
+    {
+        // 内部业务实现略
+        throw new \RuntimeException('not implemented');
+    }
+
+    public function api_send($email, $event, $data = [])
     {
         // 内部业务实现略
         throw new \RuntimeException('not implemented');
